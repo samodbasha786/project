@@ -1,0 +1,24 @@
+# ── AI / Vision ─────────────────────────────────────────────────────────────
+torch
+torchvision
+ultralytics
+Pillow
+opencv-python
+numpy
+flask
+flask-cors
+gunicorn
+pywebview
+
+# ── Currency detector extras ─────────────────────────────────────────────────
+pyttsx3            # offline text-to-speech
+SpeechRecognition  # Voice input (Google API)
+pyyaml             # Required by train_currency_model.py to fix data.yaml paths
+
+# ── Microphone backend (choose one) ──────────────────────────────────────────
+# Option A — pre-built wheel (recommended on Windows):
+#   pip install pipwin && pipwin install pyaudio
+# Option B — conda:
+#   conda install pyaudio
+# Option C — unofficial wheel:
+#   https://www.lfd.uci.edu/~gohlke/pythonlibs/#pyaudio

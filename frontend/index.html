@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VisionEYE | Neural Assistance</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Inter:wght@400;500;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body class="landing-body" id="main-body">
+    <!-- 0. INTRO SECTION (Minimalist Entry) -->
+    <section id="intro-section" class="landing-container">
+        <div class="landing-card" style="border: none; background: transparent; box-shadow: none;">
+            <div class="logo landing-logo" style="margin-bottom: 3rem;">
+                <span class="logo-icon" style="width: 80px; height: 80px; font-size: 2rem;">V</span>
+                <h1 style="font-size: 4rem;">Vision<span>EYE</span></h1>
+            </div>
+            <p class="landing-subtitle" style="font-size: 1.2rem; margin-bottom: 4rem;">Empowering independence through
+                Neural Vision.</p>
+            <button id="intro-login-btn" class="primary-btn"
+                style="width: 250px; font-size: 1.2rem; padding: 1.5rem;">Access System</button>
+        </div>
+    </section>
+
+    <!-- 1. LANDING/LOGIN SECTION (Auth Form) -->
+    <section id="landing-section" class="landing-container hidden">
+        <div class="landing-card">
+            <div class="logo landing-logo">
+                <span class="logo-icon">V</span>
+                <h1>Vision<span>EYE</span></h1>
+            </div>
+            <p class="landing-subtitle">Secure Neural Login</p>
+
+            <div class="auth-box">
+                <form id="auth-form" class="auth-form">
+                    <div class="input-group">
+                        <i class="icon-mail"></i>
+                        <input type="email" id="email" placeholder="Email Address" required>
+                    </div>
+                    <div class="input-group">
+                        <i class="icon-lock"></i>
+                        <input type="password" id="password" placeholder="Password" required>
+                    </div>
+                    <p id="error-msg"
+                        style="color: #ec4899; font-size: 0.8rem; display: none; background: rgba(236, 72, 153, 0.1); padding: 0.5rem; border-radius: 8px;">
+                        Invalid credentials. Try the demo below.</p>
+                    <button type="submit" class="primary-btn landing-btn">Login to Vision</button>
+
+                    <div
+                        style="display: flex; align-items: center; justify-content: center; gap: 0.5rem; margin-top: 1rem; color: var(--text-dim); font-size: 0.8rem;">
+                        <input type="checkbox" id="remember"> <label for="remember">Remember this device</label>
+                    </div>
+                </form>
+
+                <div style="padding: 1.5rem; border-top: 1px solid rgba(255,255,255,0.05); text-align: center;">
+                    <button id="auto-fill-btn" class="secondary-btn"
+                        style="width: 100%; font-size: 0.8rem; opacity: 0.8;">🚀 Use Demo Credentials</button>
+                </div>
+            </div>
+            <button id="back-to-intro" class="secondary-btn"
+                style="margin-top: 1.5rem; border: none; background: transparent; opacity: 0.6;">Back to Intro</button>
+        </div>
+    </section>
+
+    <!-- 2. MODE SELECTION SECTION -->
+    <section id="selection-section" class="landing-container hidden">
+        <div class="selection-card-container">
+            <h2 style="margin-bottom: 2rem; font-weight: 800; font-size: 2rem;">Select Vision Mode</h2>
+            <div style="display: flex; gap: 2rem; width: 100%; max-width: 800px;">
+                <div class="mode-card choice-card" data-mode="vision">
+                    <div class="card-icon" style="background: var(--primary);">👁️</div>
+                    <h3>General Vision</h3>
+                    <p>Navigate obstacles and identify household objects.</p>
+                    <button class="primary-btn" style="width: 100%; margin-top: 1rem;">Enter Vision</button>
+                </div>
+                <div class="mode-card choice-card" data-mode="currency">
+                    <div class="card-icon" style="background: var(--warning);">💰</div>
+                    <h3>Currency Mode</h3>
+                    <p>Strict auditing and identification of banknotes.</p>
+                    <button class="primary-btn"
+                        style="width: 100%; margin-top: 1rem; background: var(--warning); border-color: var(--warning);">Enter
+                        Cash</button>
+                </div>
+            </div>
+            <button id="back-to-login" class="secondary-btn"
+                style="margin-top: 2rem; border: none; background: transparent; text-decoration: underline;">Back to
+                Login</button>
+        </div>
+    </section>
+
+    <!-- 3. MAIN APP SECTION -->
+    <section id="app-section" class="app-container hidden">
+        <header
+            style="display: flex; justify-content: space-between; align-items: center; text-align: left; background: rgba(255,255,255,0.03); padding: 1rem 2rem; border-radius: 20px; border: 1px solid rgba(255,255,255,0.05); margin-bottom: 1rem;">
+            <div class="logo" style="margin-bottom: 0;">
+                <span class="logo-icon"
+                    style="width: 40px; height: 40px; font-size: 1.2rem; border-radius: 12px;">V</span>
+                <h1 style="font-size: 1.8rem;">Vision<span>EYE</span></h1>
+            </div>
+            <div style="display: flex; align-items: center; gap: 1.5rem;">
+                <div class="badge" id="status-badge"
+                    style="background: rgba(16, 185, 129, 0.1); color: var(--success); border-color: rgba(16, 185, 129, 0.2);">
+                    Local Brain Active</div>
+                <button id="app-logout-btn" class="secondary-btn"
+                    style="padding: 0.5rem 1rem; font-size: 0.8rem; border-radius: 10px; background: rgba(236, 72, 153, 0.1); color: #ec4899; border-color: rgba(236, 72, 153, 0.2);">Logout</button>
+            </div>
+        </header>
+
+        <main>
+            <div class="camera-wrapper">
+                <video id="webcam" autoplay muted playsinline></video>
+                <canvas id="canvas"></canvas>
+                <div id="loader" class="loader-container">
+                    <div class="spinner"></div>
+                    <p id="loader-status">Initializing Neural Engine...</p>
+                    <button id="skip-loader-btn" class="secondary-btn"
+                        style="padding: 0.5rem 1rem; font-size: 0.7rem; margin-top: 1rem; opacity: 0.5;">Manual Override
+                        (Force Start)</button>
+                </div>
+                <div id="currency-tag" class="currency-overlay hidden">CURRENCY MODE</div>
+                <div class="overlay-info">
+                    <div id="status-badge" class="badge">System Ready</div>
+                    <div id="listener-badge" class="badge badge-listening" style="display: none;">Listening...</div>
+                    <div id="detection-count" class="badge">0 Objects</div>
+                </div>
+            </div>
+
+            <div class="controls">
+                <div style="display: flex; gap: 1rem;">
+                    <button id="start-btn" class="primary-btn" style="flex: 2;">Start</button>
+                    <button id="stop-btn" class="secondary-btn" style="flex: 1;" disabled>Pause</button>
+                    <button id="fullscreen-btn" class="secondary-btn" style="padding: 0; min-width: 50px;">⛶</button>
+                </div>
+
+                <div class="toggle-group">
+                    <label class="switch">
+                        <input type="checkbox" id="voice-toggle" checked>
+                        <span class="slider round"></span>
+                    </label>
+                    <span>Voice Output</span>
+                </div>
+                <div class="toggle-group">
+                    <label class="switch">
+                        <input type="checkbox" id="vibration-toggle" checked>
+                        <span class="slider round"></span>
+                    </label>
+                    <span>Haptic Feedback</span>
+                </div>
+                <div class="toggle-group">
+                    <label class="switch">
+                        <input type="checkbox" id="currency-toggle">
+                        <span class="slider round"></span>
+                    </label>
+                    <span id="mode-toggle-label">Currency Mode</span>
+                </div>
+
+                <div style="display: flex; gap: 1rem; margin-top: auto;">
+                    <button id="back-to-selection" class="primary-btn"
+                        style="flex: 1; padding: 1rem; font-size: 0.9rem;">Change Mode</button>
+                </div>
+            </div>
+
+            <div class="feedback-panel">
+                <div class="panel-header">
+                    <h3 id="panel-title">Recent Audio Alerts</h3>
+                </div>
+                <div id="logs" class="logs-container">
+                    <p class="placeholder">Awaiting system activation...</p>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 VisionAI. Empowering Independence through AI.</p>
+        </footer>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
